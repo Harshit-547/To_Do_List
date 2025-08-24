@@ -7,14 +7,14 @@ const bgButton = document.getElementById('change-bg');
 const themeToggle = document.getElementById('toggle-theme');
 
 const bgImages = [
-  'BGs/bg1.png',
-  'BGs/bg2.jpg',
-  'BGs/bg3.jpg',
-  'BGs/bg4.jpg',
-  'BGs/bg4.jpg',
-  'BGs/bg5.jpg',
-  'BGs/bg6.png',
-  'BGs/bg7.jpg',
+  'bg1.png',
+  'bg2.jpg',
+  'bg3.jpg',
+  'bg4.jpg',
+  'bg4.jpg',
+  'bg5.jpg',
+  'bg6.png',
+  'bg7.jpg',
 
 ];
 
@@ -110,3 +110,4 @@ themeToggle.addEventListener('click', () => {
 
 // Initial render
 renderTasks();
+
